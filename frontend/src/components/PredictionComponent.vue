@@ -245,17 +245,17 @@ const reset = () => {
 
 <style scoped>
 .prediction-page {
-  max-width: 980px;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 32px 24px 64px;
+  padding: 16px 24px 40px;
   display: grid;
-  gap: 32px;
+  gap: 20px;
   font-family: var(--sans);
 }
 
 .hero-panel {
   display: grid;
-  gap: 24px;
+  gap: 20px;
   grid-template-columns: 1.6fr 1fr;
   align-items: start;
 }
@@ -267,29 +267,30 @@ const reset = () => {
 }
 
 .eyebrow {
-  margin: 0 0 12px;
+  margin: 0 0 6px;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   color: var(--accent);
 }
 
 h1 {
   margin: 0;
-  font-size: clamp(2rem, 2.6vw, 2.8rem);
-  line-height: 1.05;
+  font-size: clamp(1.4rem, 2vw, 1.9rem);
+  line-height: 1.1;
   color: var(--text-h);
 }
 
 .subtitle {
   max-width: 66ch;
-  margin-top: 16px;
+  margin-top: 8px;
+  font-size: 0.9rem;
   color: var(--text);
 }
 
 .summary-card {
-  padding: 24px;
-  border-radius: 24px;
+  padding: 16px 20px;
+  border-radius: 20px;
   background: var(--accent-bg);
   border: 1px solid var(--accent-border);
   box-shadow: var(--shadow);
@@ -297,25 +298,26 @@ h1 {
 
 .summary-card strong {
   display: block;
-  margin-bottom: 14px;
-  font-size: 1rem;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
   color: var(--text-h);
 }
 
 .summary-card p {
+  font-size: 0.85rem;
   color: var(--text);
 }
 
 .summary-card code {
   display: inline-flex;
-  margin: 0 0 8px;
-  padding: 6px 10px;
+  margin: 0 0 4px;
+  padding: 4px 8px;
   background: var(--code-bg);
 }
 
 .prediction-form {
-  padding: 36px;
-  border-radius: 32px;
+  padding: 24px;
+  border-radius: 24px;
   background: var(--bg);
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
@@ -324,34 +326,41 @@ h1 {
 
 @media (max-width: 640px) {
   .prediction-form {
-    padding: 24px 20px;
+    padding: 16px 14px;
   }
 }
 
 .fields-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px 28px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 16px;
 }
 
 @media (max-width: 1024px) {
   .fields-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 22px 24px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px 16px;
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
+  .fields-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 14px;
+  }
+}
+
+@media (max-width: 480px) {
   .fields-grid {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 12px;
   }
 }
 
 .field {
   display: grid;
-  gap: 8px;
-  font-size: 0.95rem;
+  gap: 4px;
+  font-size: 0.85rem;
 }
 
 .field span {
@@ -362,13 +371,14 @@ h1 {
 .field input,
 .field select {
   width: 100%;
-  min-height: 48px;
-  padding: 0 16px;
-  border-radius: 14px;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
   border: 1px solid var(--border);
   background: var(--bg);
   color: var(--text-h);
   font: inherit;
+  font-size: 0.9rem;
   transition:
     border-color 0.2s ease,
     box-shadow 0.2s ease,
@@ -395,12 +405,12 @@ h1 {
 }
 
 .form-actions {
-  margin-top: 32px;
-  padding-top: 24px;
+  margin-top: 20px;
+  padding-top: 16px;
   border-top: 1px solid var(--border);
   display: flex;
   align-items: flex-start;
-  gap: 14px;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
@@ -429,12 +439,13 @@ h1 {
 
 button.primary,
 button.secondary {
-  min-width: 180px;
-  padding: 14px 22px;
+  min-width: 160px;
+  padding: 10px 18px;
   border-radius: 999px;
   border: none;
   cursor: pointer;
   font-weight: 600;
+  font-size: 0.9rem;
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
@@ -464,13 +475,13 @@ button:hover:not(:disabled) {
 .inline-result {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
-  padding: 12px 20px;
-  border-radius: 16px;
+  padding: 8px 16px;
+  border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--bg);
-  min-height: 48px;
+  min-height: 40px;
   flex: 1 1 auto;
   transition: background-color 0.3s ease, border-color 0.3s ease;
 }
