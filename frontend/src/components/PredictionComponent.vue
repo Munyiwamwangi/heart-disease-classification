@@ -319,6 +319,7 @@ h1 {
   background: var(--bg);
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 @media (max-width: 640px) {
@@ -368,7 +369,11 @@ h1 {
   background: var(--bg);
   color: var(--text-h);
   font: inherit;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 .field input::placeholder,
@@ -467,6 +472,7 @@ button:hover:not(:disabled) {
   background: var(--bg);
   min-height: 48px;
   flex: 1 1 auto;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .inline-result .result-label {

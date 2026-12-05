@@ -26,8 +26,9 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Dark theme via system preference */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not(.light) {
     --text: #9ca3af;
     --text-h: #f9fafb;
     --bg: #111827;
@@ -43,6 +44,22 @@
   }
 }
 
+/* Dark theme via manual toggle */
+:root.dark {
+  --text: #9ca3af;
+  --text-h: #f9fafb;
+  --bg: #111827;
+  --bg-soft: #1f2937;
+  --border: #374151;
+  --code-bg: #1f2937;
+  --accent: #a78bfa;
+  --accent-strong: #8b5cf6;
+  --accent-bg: rgba(167, 139, 250, 0.12);
+  --accent-border: rgba(167, 139, 250, 0.4);
+  --shadow:
+    rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+}
+
 *,
 *::before,
 *::after {
@@ -54,6 +71,7 @@ body {
   min-height: 100svh;
   background: var(--bg);
   color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 h1,
