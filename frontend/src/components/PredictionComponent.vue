@@ -445,7 +445,6 @@ button.secondary {
   border: none;
   cursor: pointer;
   font-weight: 600;
-  font-size: 0.9rem;
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
@@ -475,13 +474,13 @@ button:hover:not(:disabled) {
 .inline-result {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   flex-wrap: wrap;
-  padding: 8px 16px;
-  border-radius: 12px;
+  padding: 12px 20px;
+  border-radius: 16px;
   border: 1px solid var(--border);
   background: var(--bg);
-  min-height: 40px;
+  min-height: 48px;
   flex: 1 1 auto;
   transition: background-color 0.3s ease, border-color 0.3s ease;
 }
